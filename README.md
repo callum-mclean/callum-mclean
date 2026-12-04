@@ -1,1 +1,1 @@
-Hi, I'm Callum McLean and this is where I put my personal projects. It's ... very empty at the moment but I'm working on a (natural) language-learning tool for myself now.
+My name is Callum McLean. In my day job, I am a Research Scientist at Graphcore, but this Github account is for personal projects. If you are interested in projects related to (human) learning (especially language learning) and want to get in touch, you can do so by contacting me on [LinkedIn](https://uk.linkedin.com/in/callum-mclean-982122125).
